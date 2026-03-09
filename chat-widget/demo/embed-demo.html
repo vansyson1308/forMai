@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nerd Society Chat Widget - Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, sans-serif;
+      background: #0F0F1A;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(180deg, #0F0F1A 0%, #16213E 100%);
+    }
+
+    .logo {
+      font-size: 48px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #fff 0%, #A0A0B0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #A0A0B0;
+      margin-bottom: 48px;
+      max-width: 500px;
+      line-height: 1.6;
+    }
+
+    .features {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 800px;
+    }
+
+    .feature {
+      background: rgba(22, 33, 62, 0.8);
+      border: 1px solid #2A2A4A;
+      border-radius: 12px;
+      padding: 24px;
+      width: 220px;
+      text-align: left;
+    }
+
+    .feature-icon {
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .feature-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .feature-desc {
+      font-size: 14px;
+      color: #A0A0B0;
+      line-height: 1.5;
+    }
+
+    .cta {
+      margin-top: 48px;
+      font-size: 14px;
+      color: #A0A0B0;
+    }
+
+    .cta strong {
+      color: #E94560;
+    }
+
+    /* Sample page content */
+    .content {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    .content h2 {
+      font-size: 24px;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+
+    .content p {
+      color: #A0A0B0;
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Demo Page Content -->
+  <div class="hero">
+    <div class="logo">⚡</div>
+    <h1>Nerd Society</h1>
+    <p class="subtitle">Không gian làm việc sáng tạo dành cho cộng đồng nerd. Click vào icon chat góc phải để trải nghiệm chatbot!</p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">💬</div>
+        <div class="feature-title">Hỗ trợ 24/7</div>
+        <div class="feature-desc">Chatbot thông minh giải đáp mọi thắc mắc về coworking</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">Nhanh chóng</div>
+        <div class="feature-desc">Phản hồi tức thì, tiết kiệm thời gian</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎯</div>
+        <div class="feature-title">Cá nhân hóa</div>
+        <div class="feature-desc">Tư vấn gói membership phù hợp với nhu cầu</div>
+      </div>
+    </div>
+
+    <p class="cta">
+      👇 <strong>Click icon chat góc phải</strong> để bắt đầu trò chuyện
+    </p>
+  </div>
+
+  <div class="content">
+    <h2>Về Nerd Society</h2>
+    <p>Nerd Society là không gian làm việc chung (coworking space) dành cho cộng đồng sáng tạo, freelancer và startup tại Hà Nội. Chúng tôi cung cấp các gói membership linh hoạt từ giờ lẻ đến tháng, với đầy đủ tiện nghi và không gian làm việc chuyên nghiệp.</p>
+    <p>Với 2 cơ sở tại trung tâm Hà Nội, Nerd Society mang đến cho bạn sự tiện lợi trong việc di chuyển và tiếp cận cộng đồng nerd đông đảo.</p>
+  </div>
+
+  <!-- ========================================= -->
+  <!-- WIDGET CONTAINER - REQUIRED FOR WIDGET -->
+  <!-- ========================================= -->
+  <div id="nerd-chat-widget"></div>
+
+  <!-- ========================================= -->
+  <!-- WIDGET CONFIGURATION -->
+  <!-- ========================================= -->
+  <script>
+    // Configure the widget before it loads
+    window.NERD_CHAT_CONFIG = {
+      // For DEMO: leave empty for mock mode
+      // For REAL: replace with your Dify instance
+      difyUrl: '',           // e.g., 'https://your-dify.com'
+      difyToken: '',        // e.g., 'app-xxxxxxxx'
+      position: 'bottom-right'  // or 'bottom-left'
+    };
+  </script>
+
+  <!-- ========================================= -->
+  <!-- LOAD WIDGET (from dist folder) -->
+  <!-- ========================================= -->
+  <link rel="stylesheet" href="../dist/nerd-chat-widget.css">
+  <script src="../dist/nerd-chat-widget.js"></script>
+</body>
+</html>

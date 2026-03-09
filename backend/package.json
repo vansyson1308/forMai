@@ -1,0 +1,14 @@
+{
+  "name": "nerd-society-lead-api",
+  "version": "1.0.0",
+  "description": "Lead Collection API for Nerd Society Chatbot",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nerd Society Chat Widget - Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        padding: 40px;
+        background: #1a1a2e;
+        font-family: 'Be Vietnam Pro', -apple-system, sans-serif;
+      }
+      h1 { color: #fff; }
+      p { color: #a0a0b0; }
+    </style>
+  </head>
+  <body>
+    <h1>Nerd Society Chat Widget Test</h1>
+    <p style="color: #4ade80; margin-bottom: 20px; font-size: 18px;">
+      ✅ Widget should auto-open in bottom-right corner!
+    </p>
+    <p>If not visible, press F12 to check console for errors.</p>
+    <p style="color: #ef4444;">If you see "isOpen: false" in console, click the 💬 button to open.</p>
+
+    <div id="nerd-chat-widget"></div>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
